@@ -1,0 +1,1 @@
+Just another IDE for Haiku (www.haiku-os.org)
